@@ -14,4 +14,4 @@ python -m venv .venv
 
 在 Linux 或 macOS 上使用 `python3 -m venv .venv` 并将后两行的解释器换成 `.venv/bin/python`。示例在新项目目录生成测试图、测试音和两种重绘姿态，完成 48 帧合成。结果见 `projects/demo/build/demo/candidate.mp4` 和同目录的 `technical_qc.json`。再次试跑时使用另一个项目目录。
 
-制作自己的视频时，默认在同一会话从试片做到交付，根据用户对候选片的具体反馈局部返修。建项命令、素材与曝光格式、试片和验收步骤见 [AGENTS.md](AGENTS.md)。`projects/` 下的本地素材、抽帧及构建结果由 Git 忽略。
+制作自己的视频时，默认在同一会话从试片做到交付，根据用户对候选片的具体反馈局部返修。建项命令、素材与曝光格式、试片和验收步骤见 [AGENTS.md](AGENTS.md)。
